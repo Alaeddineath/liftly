@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx=".95" cy="0" r=".9"><stop offset="0" stop-color="#e4572e" stop-opacity=".18"/><stop offset="1" stop-color="#e4572e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#e4572e"/><stop offset="1" stop-color="#c88a00"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#1b1a1e" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1280" height="560" rx="28" fill="#f6f4f1"/>
+  <rect width="1280" height="560" rx="28" fill="url(#glow)"/>
+
+  <g transform="translate(88 132)">
+    <rect width="56" height="56" rx="15" fill="#e4572e"/>
+    <g fill="#fff" transform="translate(0 -4) scale(.9)"><rect x="7" y="24" width="7" height="20" rx="2.5"/><rect x="15" y="18" width="8" height="32" rx="3"/><rect x="39" y="18" width="8" height="32" rx="3"/><rect x="48" y="24" width="7" height="20" rx="2.5"/><rect x="23" y="31.5" width="16" height="5" rx="2"/></g>
+    <text x="74" y="42" font-size="44" font-weight="800" fill="#1b1a1e" letter-spacing="-1">Liftly</text>
+    <text x="0" y="128" font-size="40" font-weight="750" fill="#1b1a1e">Log every set in seconds.</text>
+    <text x="0" y="178" font-size="40" font-weight="750" fill="#e4572e">Watch every lift go up.</text>
+    <text x="0" y="234" font-size="21" fill="#57545e">Last time's weights filled in, a rest timer,</text>
+    <text x="0" y="264" font-size="21" fill="#57545e">records, progress charts and a plate calculator.</text>
+    <g transform="translate(0 300)" font-size="16" font-weight="650">
+      <rect width="96" height="34" rx="17" fill="#fff" stroke="#d6d1c9"/><text x="48" y="22" text-anchor="middle" fill="#1b1a1e">Offline</text>
+      <rect x="106" width="118" height="34" rx="17" fill="#fff" stroke="#d6d1c9"/><text x="165" y="22" text-anchor="middle" fill="#1b1a1e">No account</text>
+      <rect x="234" width="148" height="34" rx="17" fill="#fff" stroke="#d6d1c9"/><text x="308" y="22" text-anchor="middle" fill="#1b1a1e">EN · FR · العربية</text>
+    </g>
+  </g>
+
+  <g transform="translate(720 70)" filter="url(#sh)">
+    <rect width="472" height="420" rx="24" fill="#fff" stroke="#e4e0da"/>
+    <text x="26" y="48" font-size="22" font-weight="800" fill="#1b1a1e">Push</text>
+    <circle cx="94" cy="41" r="5" fill="#e4572e"/>
+    <text x="26" y="76" font-size="15" fill="#57545e"><tspan font-weight="800" fill="#1b1a1e">24:18</tspan>   3 of 4 sets   1,535 kg</text>
+    <rect x="26" y="90" width="420" height="6" rx="3" fill="#efebe6"/><rect x="26" y="90" width="315" height="6" rx="3" fill="url(#bar)"/>
+
+    <text x="26" y="134" font-size="18" font-weight="750" fill="#1b1a1e">Bench press</text>
+    <rect x="148" y="120" width="56" height="20" rx="10" fill="#fde3e0"/><text x="176" y="135" font-size="12" font-weight="700" text-anchor="middle" fill="#a52c22">Chest</text>
+    <g font-size="12" font-weight="700" fill="#8a8690"><text x="40" y="166" text-anchor="middle">SET</text><text x="130" y="166" text-anchor="middle">LAST TIME</text><text x="260" y="166" text-anchor="middle">KG</text><text x="350" y="166" text-anchor="middle">REPS</text></g>
+
+    <g transform="translate(18 176)">
+      <rect width="436" height="50" rx="12" fill="#def3e8"/>
+      <text x="22" y="31" font-size="16" font-weight="700" fill="#57545e" text-anchor="middle">1</text>
+      <text x="112" y="31" font-size="14" fill="#8a8690" text-anchor="middle">80 kg × 6</text>
+      <text x="242" y="32" font-size="18" font-weight="800" fill="#1b1a1e" text-anchor="middle">82.5</text>
+      <text x="332" y="32" font-size="18" font-weight="800" fill="#1b1a1e" text-anchor="middle">6</text>
+      <rect x="388" y="4" width="42" height="42" rx="12" fill="#1f8a5b"/><path d="M398 25.5l7 7 14-14" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(18 232)">
+      <rect width="436" height="50" rx="12" fill="#def3e8"/>
+      <path d="M16 18h12v7a6 6 0 0 1-12 0z M22 31v5 M17 38h10" fill="none" stroke="#c88a00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="112" y="31" font-size="14" fill="#8a8690" text-anchor="middle">80 kg × 6</text>
+      <text x="242" y="32" font-size="18" font-weight="800" fill="#1b1a1e" text-anchor="middle">85</text>
+      <text x="332" y="32" font-size="18" font-weight="800" fill="#1b1a1e" text-anchor="middle">6</text>
+      <rect x="388" y="4" width="42" height="42" rx="12" fill="#1f8a5b"/><path d="M398 25.5l7 7 14-14" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(18 288)">
+      <text x="22" y="31" font-size="16" font-weight="700" fill="#57545e" text-anchor="middle">3</text>
+      <text x="112" y="31" font-size="14" fill="#8a8690" text-anchor="middle">80 kg × 5</text>
+      <rect x="196" y="4" width="92" height="42" rx="10" fill="#f6f4f1" stroke="#d6d1c9"/><text x="242" y="31" font-size="17" fill="#8a8690" text-anchor="middle">80</text>
+      <rect x="296" y="4" width="72" height="42" rx="10" fill="#f6f4f1" stroke="#d6d1c9"/><text x="332" y="31" font-size="17" fill="#8a8690" text-anchor="middle">5</text>
+      <rect x="388" y="4" width="42" height="42" rx="12" fill="#fff" stroke="#d6d1c9" stroke-width="1.5"/>
+    </g>
+
+    <g transform="translate(26 354)">
+      <rect width="420" height="48" rx="16" fill="#1b1a1e"/>
+      <rect width="250" height="48" rx="16" fill="#e4572e" opacity=".75"/>
+      <text x="22" y="31" font-size="15" font-weight="600" fill="#f6f4f1">Rest</text>
+      <text x="70" y="33" font-size="22" font-weight="800" fill="#fff">1:12</text>
+      <rect x="292" y="10" width="54" height="28" rx="14" fill="none" stroke="#f6f4f1" stroke-opacity=".5"/><text x="319" y="29" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">+15</text>
+      <rect x="354" y="10" width="56" height="28" rx="14" fill="#f6f4f1"/><text x="382" y="29" font-size="14" font-weight="700" fill="#1b1a1e" text-anchor="middle">Skip</text>
+    </g>
+  </g>
+</svg>
