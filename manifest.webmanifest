@@ -1,0 +1,14 @@
+{
+  "name": "Liftly: gym log",
+  "short_name": "Liftly",
+  "description": "A gym log that remembers last time's weights, spots your records and loads the bar for you. Private and offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4f1",
+  "theme_color": "#e4572e",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
