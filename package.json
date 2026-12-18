@@ -1,0 +1,11 @@
+{
+  "name": "liftly",
+  "version": "1.0.0",
+  "description": "A gym log that remembers last time's weights, spots your records and loads the bar for you. No account, no server, works offline.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
