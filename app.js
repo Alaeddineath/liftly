@@ -1139,8 +1139,13 @@
 
   // Enter moves from weight to reps, and from reps ticks the set.
   document.addEventListener('keydown', function (e) {
-    if (e.key !== 'Enter' || dlg.open) return;
     var el = e.target;
+    var typing = /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable;
+    if (!typing && !dlg.open && !e.ctrlKey && !e.metaKey && !e.altKey && /^[1-4]$/.test(e.key)) {
+      show(['train', 'history', 'progress', 'tools'][+e.key - 1], true);
+      return;
+    }
+    if (e.key !== 'Enter' || dlg.open) return;
     if (!el.dataset || !el.dataset.field) return;
     var entry = findEntry(el);
     if (el.dataset.field === 'w' && entry) {
